@@ -1,0 +1,13 @@
+version: "3.9"
+
+services:
+  approval_app:
+    build: .
+    container_name: submission-system
+    ports:
+      - "1888:5000"
+    volumes:
+      - .:/app
+    env_file:
+      - .env
+    restart: always
